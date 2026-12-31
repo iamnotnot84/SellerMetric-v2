@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sellermetric.vercel.app/sitemap.xml
